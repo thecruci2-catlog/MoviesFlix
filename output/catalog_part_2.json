@@ -1,0 +1,79 @@
+{
+  "part": 2,
+  "version": 1,
+  "updated_at": "2026-12-03T10:38:00+05:30",
+  "items": [
+    {
+      "id": "part2-anime-001",
+      "title": "Spring Anime Short (Test Stream)",
+      "type": "anime",
+      "category": "anime",
+      "language": "Japanese",
+      "year": 2024,
+      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/800px-Big_buck_bunny_poster_big.jpg",
+      "streams": [
+        {
+          "quality": "1080p",
+          "format": "mp4",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+          "headers": {
+            "User-Agent": "MoviesFlix-Android/1.0"
+          }
+        },
+        {
+          "quality": "720p",
+          "format": "mp4",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+          "headers": {}
+        }
+      ],
+      "subtitles": [
+        {
+          "language": "en",
+          "label": "English",
+          "url": "https://example.com/subtitles/part2-anime-001-en.vtt"
+        }
+      ]
+    },
+    {
+      "id": "part2-movie-001",
+      "title": "Joyride Test Cut (Movie)",
+      "type": "movie",
+      "category": "movies",
+      "language": "Hindi",
+      "year": 2025,
+      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/800px-Sintel_poster.jpg",
+      "streams": [
+        {
+          "quality": "720p",
+          "format": "mp4",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoy.mp4",
+          "headers": {
+            "Referer": "https://example.com/"
+          }
+        }
+      ],
+      "subtitles": []
+    },
+    {
+      "id": "part2-live-001",
+      "title": "24/7 Sample Loop Channel",
+      "type": "live",
+      "category": "live_tv",
+      "language": "English",
+      "year": 2026,
+      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Tears_of_Steel_poster.jpg/800px-Tears_of_Steel_poster.jpg",
+      "streams": [
+        {
+          "quality": "720p",
+          "format": "mp4",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+          "headers": {
+            "User-Agent": "MoviesFlix-Android/1.0"
+          }
+        }
+      ],
+      "subtitles": []
+    }
+  ]
+}
