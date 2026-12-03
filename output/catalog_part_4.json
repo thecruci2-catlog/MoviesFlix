@@ -1,0 +1,84 @@
+{
+  "part": 4,
+  "version": 1,
+  "updated_at": "2026-12-03T14:24:00+05:30",
+  "items": [
+    {
+      "id": "part4-movie-001",
+      "title": "Bollywood Drama Premiere (1080p)",
+      "type": "movie",
+      "category": "movies",
+      "language": "Hindi",
+      "year": 2026,
+      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/800px-Big_buck_bunny_poster_big.jpg",
+      "streams": [
+        {
+          "quality": "1080p",
+          "format": "mp4",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
+          "headers": {
+            "User-Agent": "MoviesFlix-Android/1.0"
+          }
+        },
+        {
+          "quality": "720p",
+          "format": "mp4",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBlender.mp4",
+          "headers": {}
+        }
+      ],
+      "subtitles": [
+        {
+          "language": "hi",
+          "label": "Hindi",
+          "url": "https://example.com/subtitles/part4-movie-001-hi.vtt"
+        },
+        {
+          "language": "en",
+          "label": "English",
+          "url": "https://example.com/subtitles/part4-movie-001-en.vtt"
+        }
+      ]
+    },
+    {
+      "id": "part4-series-001",
+      "title": "Crime Files Season 1 Ep. 1",
+      "type": "series",
+      "category": "series",
+      "language": "Hindi",
+      "year": 2025,
+      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/800px-Sintel_poster.jpg",
+      "streams": [
+        {
+          "quality": "720p",
+          "format": "mp4",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+          "headers": {
+            "Referer": "https://example.com/"
+          }
+        }
+      ],
+      "subtitles": []
+    },
+    {
+      "id": "part4-live-001",
+      "title": "Live Sports & Highlights Feed",
+      "type": "live",
+      "category": "live_tv",
+      "language": "English",
+      "year": 2026,
+      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Tears_of_Steel_poster.jpg/800px-Tears_of_Steel_poster.jpg",
+      "streams": [
+        {
+          "quality": "720p",
+          "format": "mp4",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+          "headers": {
+            "User-Agent": "MoviesFlix-Android/1.0"
+          }
+        }
+      ],
+      "subtitles": []
+    }
+  ]
+}
