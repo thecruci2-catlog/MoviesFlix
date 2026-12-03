@@ -1,0 +1,24 @@
+{
+  "catalog_name": "MoviesFlix Catalog",
+  "package_name": "com.moviesflix.app",
+  "version": 1,
+  "updated_at": "2026-12-03T14:22:00+05:30",
+  "default_index_url": "https://raw.githubusercontent.com/thecruci2-catlog/MoviesFlix/refs/heads/main/output/index.json",
+  "parts": [
+    {
+      "part": 1,
+      "title": "Catalog Part 1",
+      "url": "https://raw.githubusercontent.com/thecruci2-catlog/MoviesFlix/refs/heads/main/output/catalog_part_1.json"
+    },
+    {
+      "part": 2,
+      "title": "Catalog Part 2",
+      "url": "https://raw.githubusercontent.com/thecruci2-catlog/MoviesFlix/refs/heads/main/output/catalog_part_2.json"
+    },
+    {
+      "part": 3,
+      "title": "Catalog Part 3",
+      "url": "https://raw.githubusercontent.com/thecruci2-catlog/MoviesFlix/refs/heads/main/output/catalog_part_3.json"
+    }
+  ]
+}
