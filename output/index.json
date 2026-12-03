@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-03T10:19:00+05:30",
+  "items": [
+    {
+      "id": "sample-movie-001",
+      "title": "Big Buck Bunny (Test Stream)",
+      "type": "movie",
+      "category": "movies",
+      "language": "English",
+      "year": 2008,
+      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/800px-Big_buck_bunny_poster_big.jpg",
+      "streams": [
+        {
+          "quality": "720p",
+          "format": "mp4",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBlender.mp4",
+          "headers": {
+            "User-Agent": "MoviesFlix-Android/1.0"
+          }
+        },
+        {
+          "quality": "480p",
+          "format": "mp4",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+          "headers": {}
+        }
+      ],
+      "subtitles": [
+        {
+          "language": "en",
+          "label": "English",
+          "url": "https://example.com/subtitles/big-buck-bunny-en.vtt"
+        }
+      ]
+    },
+    {
+      "id": "sample-series-001",
+      "title": "Sintel Episode 1 (Test Stream)",
+      "type": "series",
+      "category": "series",
+      "language": "English",
+      "year": 2010,
+      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/800px-Sintel_poster.jpg",
+      "streams": [
+        {
+          "quality": "720p",
+          "format": "mp4",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+          "headers": {
+            "Referer": "https://example.com/"
+          }
+        }
+      ],
+      "subtitles": []
+    }
+  ]
+}
