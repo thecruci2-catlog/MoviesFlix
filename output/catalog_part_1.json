@@ -1,0 +1,77 @@
+{
+  "part": 1,
+  "version": 1,
+  "updated_at": "2026-12-03T10:36:00+05:30",
+  "items": [
+    {
+      "id": "part1-movie-001",
+      "title": "Big Buck Bunny (1080p / 720p)",
+      "type": "movie",
+      "category": "movies",
+      "language": "English",
+      "year": 2008,
+      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/800px-Big_buck_bunny_poster_big.jpg",
+      "streams": [
+        {
+          "quality": "1080p",
+          "format": "mp4",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+          "headers": {
+            "User-Agent": "MoviesFlix-Android/1.0"
+          }
+        },
+        {
+          "quality": "720p",
+          "format": "mp4",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBlender.mp4",
+          "headers": {}
+        }
+      ],
+      "subtitles": [
+        {
+          "language": "en",
+          "label": "English",
+          "url": "https://example.com/subtitles/big-buck-bunny-en.vtt"
+        }
+      ]
+    },
+    {
+      "id": "part1-movie-002",
+      "title": "Elephant Dream (Test Stream)",
+      "type": "movie",
+      "category": "movies",
+      "language": "English",
+      "year": 2006,
+      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Elephants_Dream_s5_both.jpg/800px-Elephants_Dream_s5_both.jpg",
+      "streams": [
+        {
+          "quality": "720p",
+          "format": "mp4",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+          "headers": {}
+        }
+      ],
+      "subtitles": []
+    },
+    {
+      "id": "part1-series-001",
+      "title": "Tears of Steel (Series/Special Test)",
+      "type": "series",
+      "category": "series",
+      "language": "English",
+      "year": 2012,
+      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Tears_of_Steel_poster.jpg/800px-Tears_of_Steel_poster.jpg",
+      "streams": [
+        {
+          "quality": "720p",
+          "format": "mp4",
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+          "headers": {
+            "Referer": "https://example.com/"
+          }
+        }
+      ],
+      "subtitles": []
+    }
+  ]
+}
